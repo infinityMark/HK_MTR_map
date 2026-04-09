@@ -1,9 +1,5 @@
-# HK_MTR_map
-3D interactive HK MTR map using Cesium.js &amp; CSDI Open Data. Features 3D station structures, color-coded line polylines (Kwun Tong, Tsuen Wan, Island, East Rail, etc.), and a dynamic bilingual UI. Visualizing urban railway infrastructure through real-time GIS data integration.
-
 # HK MTR 3D Interactive Map (HK_MTR_map)
-
-An immersive 3D visualization of the Hong Kong MTR network built with **Cesium.js**. This project leverages open spatial data to render station structures and connect them into a comprehensive, color-coded railway system.
+3D interactive HK MTR map using Cesium.js &amp; CSDI Open Data. Features 3D station structures, color-coded line polylines (Kwun Tong, Tsuen Wan, Island, East Rail, etc.), and a dynamic bilingual UI. Visualizing urban railway infrastructure through real-time GIS data integration.
 
 ## 🚀 Features
 
